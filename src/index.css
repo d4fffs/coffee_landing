@@ -49,65 +49,69 @@
 
 :root {
   --radius: 0.75rem;
-  --background: oklch(0.15 0.02 260);
-  /* Deep Charcoal/Ink Blue-Grey */
-  --foreground: oklch(0.95 0.02 80);
-  /* Warm White/Canvas */
-  --card: oklch(0.2 0.02 260);
-  --card-foreground: oklch(0.95 0.02 80);
-  --popover: oklch(0.2 0.02 260);
-  --popover-foreground: oklch(0.95 0.02 80);
-  --primary: oklch(0.75 0.18 70);
-  /* Variable Gold/Amber */
-  --primary-foreground: oklch(0.15 0.02 260);
-  --secondary: oklch(0.25 0.05 320);
-  /* Deep Plum/canvas */
-  --secondary-foreground: oklch(0.95 0.02 80);
-  --muted: oklch(0.25 0.02 260);
-  --muted-foreground: oklch(0.7 0.05 80);
-  --accent: oklch(0.6 0.22 25);
-  /* Vivid Crimson/Red Paint */
-  --accent-foreground: oklch(0.985 0 0);
+
+  /* ☕ COFFEE SHOP COLOR PALETTE */
+  --background: oklch(0.12 0.025 45);
+  /* Deep espresso dark brown */
+  --foreground: oklch(0.95 0.025 75);
+  /* Warm cream / steamed milk */
+  --card: oklch(0.17 0.025 45);
+  /* Dark roast card bg */
+  --card-foreground: oklch(0.95 0.025 75);
+  --popover: oklch(0.17 0.025 45);
+  --popover-foreground: oklch(0.95 0.025 75);
+  --primary: oklch(0.72 0.12 65);
+  /* Caramel amber — the main accent */
+  --primary-foreground: oklch(0.1 0.02 45);
+  --secondary: oklch(0.22 0.035 50);
+  /* Dark mocha */
+  --secondary-foreground: oklch(0.9 0.02 75);
+  --muted: oklch(0.22 0.02 50);
+  --muted-foreground: oklch(0.62 0.055 60);
+  /* Latte brown */
+  --accent: oklch(0.55 0.1 40);
+  /* Warm terracotta / burnt sienna */
+  --accent-foreground: oklch(0.98 0 0);
   --destructive: oklch(0.5 0.2 25);
-  --border: oklch(0.3 0.02 260);
-  --input: oklch(0.3 0.02 260);
-  --ring: oklch(0.75 0.18 70);
-  --chart-1: oklch(0.75 0.18 70);
-  --chart-2: oklch(0.6 0.22 25);
-  --chart-3: oklch(0.8 0.15 200);
-  /* Sky Blue Paint */
-  --chart-4: oklch(0.6 0.25 140);
-  /* Green Paint */
-  --chart-5: oklch(0.7 0.2 320);
-  --sidebar: oklch(0.15 0.02 260);
-  --sidebar-foreground: oklch(0.95 0.02 80);
-  --sidebar-primary: oklch(0.75 0.18 70);
-  --sidebar-primary-foreground: oklch(0.15 0.02 260);
-  --sidebar-accent: oklch(0.2 0.02 260);
-  --sidebar-accent-foreground: oklch(0.95 0.02 80);
-  --sidebar-border: oklch(0.3 0.02 260);
-  --sidebar-ring: oklch(0.75 0.18 70);
+  --border: oklch(0.25 0.03 50);
+  /* Coffee wood border */
+  --input: oklch(0.25 0.03 50);
+  --ring: oklch(0.72 0.12 65);
+
+  --chart-1: oklch(0.72 0.12 65);
+  --chart-2: oklch(0.55 0.1 40);
+  --chart-3: oklch(0.8 0.1 90);
+  --chart-4: oklch(0.6 0.08 30);
+  --chart-5: oklch(0.7 0.09 55);
+  --sidebar: oklch(0.12 0.025 45);
+  --sidebar-foreground: oklch(0.95 0.025 75);
+  --sidebar-primary: oklch(0.72 0.12 65);
+  --sidebar-primary-foreground: oklch(0.1 0.02 45);
+  --sidebar-accent: oklch(0.22 0.035 50);
+  --sidebar-accent-foreground: oklch(0.9 0.02 75);
+  --sidebar-border: oklch(0.25 0.03 50);
+  --sidebar-ring: oklch(0.72 0.12 65);
 }
 
 .dark {
-  --background: oklch(0.15 0.02 260);
-  --foreground: oklch(0.95 0.02 80);
-  --card: oklch(0.2 0.02 260);
-  --card-foreground: oklch(0.95 0.02 80);
-  --popover: oklch(0.2 0.02 260);
-  --popover-foreground: oklch(0.95 0.02 80);
-  --primary: oklch(0.75 0.18 70);
-  --primary-foreground: oklch(0.15 0.02 260);
-  --secondary: oklch(0.25 0.05 320);
-  --secondary-foreground: oklch(0.95 0.02 80);
-  --muted: oklch(0.25 0.02 260);
-  --muted-foreground: oklch(0.7 0.05 80);
-  --accent: oklch(0.6 0.22 25);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: oklch(0.12 0.025 45);
+  --foreground: oklch(0.95 0.025 75);
+  --card: oklch(0.17 0.025 45);
+  --card-foreground: oklch(0.95 0.025 75);
+  --popover: oklch(0.17 0.025 45);
+  --popover-foreground: oklch(0.95 0.025 75);
+  --primary: oklch(0.72 0.12 65);
+  --primary-foreground: oklch(0.1 0.02 45);
+  --secondary: oklch(0.22 0.035 50);
+  --secondary-foreground: oklch(0.9 0.02 75);
+  --muted: oklch(0.22 0.02 50);
+  --muted-foreground: oklch(0.62 0.055 60);
+  --accent: oklch(0.55 0.1 40);
+  --accent-foreground: oklch(0.98 0 0);
   --destructive: oklch(0.5 0.2 25);
-  --border: oklch(0.3 0.02 260);
-  --input: oklch(0.3 0.02 260);
-  --ring: oklch(0.75 0.18 70);
+  --border: oklch(0.25 0.03 50);
+  --input: oklch(0.25 0.03 50);
+  --ring: oklch(0.72 0.12 65);
 }
 
 @layer base {
@@ -154,16 +158,15 @@
   /* Hide scrollbar for IE, Edge and Firefox */
   html {
     -ms-overflow-style: none;
-    /* IE and Edge */
     scrollbar-width: none;
-    /* Firefox */
   }
 
   /* Text Outline for Marquee */
   .text-outline {
-    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+    -webkit-text-stroke: 1px rgba(200, 150, 80, 0.15);
     color: transparent;
   }
+
   /* Premium Utilities */
   .grain {
     position: relative;
@@ -175,18 +178,20 @@
     pointer-events: none;
     z-index: 5;
     background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
-    opacity: 0.02;
+    opacity: 0.03;
     will-change: opacity;
   }
 
   .glass-card {
-    @apply bg-[#0f0f12]/40 backdrop-blur-2xl border border-white/5 shadow-2xl;
+    @apply backdrop-blur-2xl border shadow-2xl;
+    background: oklch(0.15 0.025 45 / 50%);
+    border-color: oklch(0.4 0.06 55 / 10%);
     transform-style: preserve-3d;
     backface-visibility: hidden;
   }
 
   .premium-shadow {
-    box-shadow: 0 0 50px -12px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 60px -12px rgba(180, 110, 30, 0.25);
   }
 
   /* Animated Border Gradient */
@@ -208,7 +213,7 @@
   }
 
   .animated-border:hover::after {
-    opacity: 0.3;
+    opacity: 0.35;
   }
   
   /* Performance Optimizations */
@@ -217,61 +222,63 @@
     contain-intrinsic-size: 100vh;
   }
   
-    /* Mesh Gradient Utility */
-    .mesh-gradient-container {
-        position: absolute;
-        inset: 0;
-        overflow: hidden;
-        background: var(--background);
-        z-index: 0;
-    }
+  /* Mesh Gradient Utility */
+  .mesh-gradient-container {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: var(--background);
+    z-index: 0;
+  }
 
-    .mesh-orb {
-        position: absolute;
-        border-radius: 50%;
-        filter: blur(100px);
-        opacity: 0.5;
-        will-change: transform;
-    }
+  .mesh-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.4;
+    will-change: transform;
+  }
 
-    .orb-1 { width: 60vw; height: 60vw; background: oklch(0.6 0.22 25); top: -10%; left: -10%; }
-    .orb-2 { width: 50vw; height: 50vw; background: oklch(0.75 0.18 70); top: 20%; right: -5%; }
-    .orb-3 { width: 45vw; height: 45vw; background: oklch(0.25 0.05 320); bottom: -10%; left: 20%; }
-    .orb-4 { width: 40vw; height: 40vw; background: oklch(0.6 0.22 25); bottom: 10%; right: 10%; }
+  /* Coffee-toned mesh orbs */
+  .orb-1 { width: 60vw; height: 60vw; background: oklch(0.55 0.1 40); top: -10%; left: -10%; }
+  .orb-2 { width: 50vw; height: 50vw; background: oklch(0.72 0.12 65); top: 20%; right: -5%; }
+  .orb-3 { width: 45vw; height: 45vw; background: oklch(0.22 0.035 50); bottom: -10%; left: 20%; }
+  .orb-4 { width: 40vw; height: 40vw; background: oklch(0.55 0.1 40); bottom: 10%; right: 10%; }
 
-    .animate-gradient-slow {
-        background-size: 200% 200%;
-        animation: gradient-move 15s ease infinite;
-    }
+  .animate-gradient-slow {
+    background-size: 200% 200%;
+    animation: gradient-move 15s ease infinite;
+  }
 
-    @keyframes gradient-move {
-        0% { background-position: 0% 50%; }
-        50% { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
-    }
+  @keyframes gradient-move {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
 
-    .gradient-border-card {
-        position: relative;
-        background: linear-gradient(to bottom right, oklch(0.2 0.02 260), oklch(0.15 0.02 260));
-        border: 1px solid oklch(0.3 0.02 260 / 30%);
-        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-        overflow: hidden;
-        transform-style: preserve-3d;
-        backface-visibility: hidden;
-    }
-.gradient-border-card::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        padding: 2px;
-        background: linear-gradient(to bottom right, var(--primary), var(--accent), var(--secondary));
-        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-        -webkit-mask-composite: xor;
-        mask-composite: exclude;
-        opacity: 0.5;
-        pointer-events: none;
-    }
+  .gradient-border-card {
+    position: relative;
+    background: linear-gradient(to bottom right, oklch(0.17 0.025 45), oklch(0.12 0.025 45));
+    border: 1px solid oklch(0.3 0.03 50 / 30%);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+  }
+
+  .gradient-border-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    background: linear-gradient(to bottom right, var(--primary), var(--accent), var(--secondary));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0.5;
+    pointer-events: none;
+  }
 
   /* GPU Acceleration */
   .transform-gpu {
@@ -303,11 +310,44 @@
 
   .blend-top-black {
     @apply absolute top-0 left-0 w-full h-32 md:h-64 pointer-events-none z-20;
-    background: linear-gradient(to bottom, #000, transparent);
+    background: linear-gradient(to bottom, oklch(0.12 0.025 45), transparent);
   }
 
   .blend-bottom-black {
     @apply absolute bottom-0 left-0 w-full h-32 md:h-64 pointer-events-none z-20;
-    background: linear-gradient(to top, #000, transparent);
+    background: linear-gradient(to top, oklch(0.12 0.025 45), transparent);
+  }
+
+  /* ── Marquee ────────────────────────────── */
+  .marquee-wrap {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee-track {
+    display: inline-flex;
+    gap: 3rem;
+    animation: marquee-scroll 28s linear infinite;
+    will-change: transform;
+  }
+  .marquee-track:hover { animation-play-state: paused; }
+  @keyframes marquee-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ── Text line reveal (overflow clipping) ── */
+  .line-wrap {
+    overflow: hidden;
+    display: block;
+  }
+
+  /* ── Clip-path section reveal ─────────────── */
+  .clip-reveal {
+    clip-path: inset(0 0 100% 0);
+  }
+
+  /* ── Counter number ────────────────────────── */
+  .counter-num {
+    font-variant-numeric: tabular-nums;
   }
 }
